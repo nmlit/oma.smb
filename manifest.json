@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "oma.smb",
+  "name": "SMB",
+  "version": "1.0.0",
+  "author": "nmlit",
+  "license": "MIT",
+  "description": "Meny i Omarchy-baren med dina SMB-shares. Valet monteras med gio mount och öppnas i Folio.",
+  "kinds": ["service", "bar-widget"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "SMB-shares",
+    "description": "Klick fäller ut en meny med shares från ~/.config/oma.smb/shares.conf. Vänsterklick på en rad monterar och öppnar den i Folio, högerklick öppnar konfigmappen.",
+    "category": "System",
+    "defaultSection": "right",
+    "allowMultiple": false
+  }
+}
