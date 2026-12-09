@@ -13,7 +13,7 @@ Item {
   readonly property string pluginId: "oma.smb"
   readonly property string script: Qt.resolvedUrl("smb.sh").toString().replace("file://", "")
 
-  // [{ name: "Safe", url: "smb://…" }, …] i den ordning de står i filen.
+  // [{ name: "Media", url: "smb://…" }, …] i den ordning de står i filen.
   property var shares: []
 
   function reload() {

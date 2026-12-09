@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "oma.smb",
   "name": "SMB",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "nmlit",
   "license": "MIT",
   "description": "Meny i Omarchy-baren med dina SMB-shares. Valet monteras med gio mount och öppnas i Folio.",

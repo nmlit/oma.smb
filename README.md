@@ -38,8 +38,8 @@ aldrig över den. Saknas filen skapas den första gången från den medföljande
 
 ```ini
 # Kommentar
-Safe = smb://10.10.10.50/safe/!Google Drive/Backup/
-Shr2 = smb://10.10.10.50/shr2/
+Media = smb://nas.local/media/
+Dokument = smb://server.local/dokument/
 ```
 
 - En share per rad: `Namn = smb://server/share/valfri/undermapp/`.
